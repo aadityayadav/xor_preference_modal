@@ -1,3 +1,6 @@
+## Test Description
+In this task, the model is asked to solve a derivative based math problem using the python_expression tool, then return its result through submit_answer. It’s designed as a warm-up case to check whether the agent can follow the loop correctly: perform calculations in Python, capture the correct numeric output, and call the submission tool with the final answer. Failures usually come from forgetting to call submit_answer, misformatting the output, or making a simple arithmetic mistake.
+
 ## Test Prompt
 "Let f(x) = x**3 * math.sin(x) + 2 * math.e**(-x).\n"
 "Compute numerical estimates of f'(x) using the 4th-order central difference formula\n"
